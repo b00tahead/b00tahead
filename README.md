@@ -1,12 +1,12 @@
-# Senior Frontend Engineer, Accessible & Human-Centered Design Systems
+# Senior Frontend Engineer & Drupal Developer | Accessibility, Design Systems & Human-Centered Experiences
 
-I design and build accessible, human-centered design systems so product teams can ship consistent interfaces that everyone can use.
+I build accessible, human-centered interfaces.
 
-I build for people who want software that works with little friction: simple interactions, minimal noise, and interfaces that stay usable with a keyboard, a screen reader, or just eyes and hands on a busy day. Accessibility and clarity are the baseline.
+My work centers around Drupal and frontend development, and it's all about making digital experiences usable for everyone, not just most people. I don't treat accessibility as an afterthought.
 
-At UK HealthCare, I built a design system used across four to five applications. I handled most of the component design, accessibility work, and testing for more than 20 components.
+At UK HealthCare, I built and designed a production React design system that was used across 4-5 apps. I led the component architecture, accessibility, and testing for 20+ components. The result was a set of reusable, WCAG-compliant UI components that teams could trust across products. I take the same approach with Drupal: building accessible themes, clean component systems, and front ends that actually work for users.
 
-I treat AI as a collaborator. I ask it for options, feedback, or a first draft of work that would otherwise be a chore, then I decide what ships. Architecture, accessibility decisions, and the final call stay with me, because real people are on the other side of the interface.
+I use AI to speed up the process—generating boilerplate, debugging edge cases, and suggesting patterns. I leave the human judgment to what actually matters: is it usable? Is it inclusive? Is it well designed? The tools assist; they don't replace.
 
 ## Featured
 

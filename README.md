@@ -12,4 +12,6 @@ I use AI to speed up the process—generating boilerplate, debugging edge cases,
 
 **[Meridian](https://github.com/b00tahead/meridian)** — A small React design system: semantic tokens, accessible primitives, and composed components. It is the kind of shared UI a product team can own. [Storybook](https://b00tahead.github.io/meridian/) is the documentation site.
 
+**[Lattice](https://github.com/b00tahead/lattice)** — A shared drawing canvas for a few people on a voice call. Each browser owns the document, drawing is local and immediate, and a thin Go relay syncs updates to everyone in the room. Keyboard access, dragging alternatives, and offline edits that merge on reconnect are part of the first version.
+
 [GitHub](https://github.com/b00tahead) · [LinkedIn](https://www.linkedin.com/in/mayscott) · [X](https://x.com/_scottmay)
